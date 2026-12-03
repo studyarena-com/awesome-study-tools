@@ -184,6 +184,26 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "ai-cheat-sheet-maker",
+      "name": "AI Cheat Sheet Maker",
+      "url": "https://aicheatsheetmaker.com/",
+      "description": "Turns lecture notes, text-based PDFs or an exam topic into an editable one-page cheat sheet that can be printed or exported.",
+      "categories": [
+        "lecture-document-ai",
+        "test-prep"
+      ],
+      "regions": [],
+      "countries": [],
+      "ai_role": "native",
+      "access": "free",
+      "platforms": [
+        "Web"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-02"
+    },
+    {
       "id": "alef-education",
       "name": "Alef Education",
       "url": "https://www.alefeducation.com/",
