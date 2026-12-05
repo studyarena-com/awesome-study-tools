@@ -8,7 +8,7 @@
 [![Catalog validation](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml)
 [![Link check](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml)
 [![CC0 1.0](https://img.shields.io/badge/license-CC0--1.0-4a5568.svg)](LICENSE)
-![176 tools](https://img.shields.io/badge/tools-176-315c4c.svg)
+![177 tools](https://img.shields.io/badge/tools-177-315c4c.svg)
 
 A global, community-curated directory of study and learning tools. **The complete resource is the clickable Markdown list on this repository page**—no app or separate site required. Browse by category or region below, or use <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>F</kbd> to find a tool.
 
@@ -90,6 +90,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 - [Question.AI](https://www.questionai.com/) - Snap-a-question AI solver for math, science, and written subjects. _Freemium · AI-native · iOS · Android_
 - [Squirrel AI](https://squirrelai.com/) - Adaptive learning and practice delivered online and through learning centres. _Pay as you go · AI-native · Web_
 - [StudyArena](https://studyarena.com/) 🏠 - Multi-model study workspace for comparing AI answers and creating materials from uploaded coursework. _Free · AI-native · Web_
+- [Whiteboard AI Tutor](https://molly554.github.io/whiteboard-ai-tutor/) - Replay model-generated whiteboard explanations and inspect drawing steps; generating new lessons requires user-provided API keys. _Free · AI-native · Web_
 - [Wolfram Alpha](https://www.wolframalpha.com/) - Computational knowledge engine with step-by-step math/science solutions. _Freemium · AI-native · Web · iOS · Android_
 - [Xueersi](https://www.xueersi.com/) - Adaptive learning devices, digital practice, and enrichment classes for learners in China. _Paid · AI-native · Web_
 - [Yuanfudao / Xiaohou AI](https://www.yuanfudao.com/) - Photo-based problem explanations and AI-assisted learning for students in China. _Freemium · AI-native · Web_
@@ -111,6 +112,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 - [Qubena](https://qubena.com/) - COMPASS's AI-adaptive tablet math/Japanese for elementary and junior high schools. _Institutional · AI-native · Web_
 - [Siyavula](https://www.siyavula.com/) - Open textbooks and adaptive mathematics and science practice. _Institutional · AI-native · Web_
 - [Symbolab](https://www.symbolab.com/) - Step-by-step solver for algebra through calculus with detailed explanations. _Freemium · AI features · Web · iOS · Android_
+- [Whiteboard AI Tutor](https://molly554.github.io/whiteboard-ai-tutor/) - Replay model-generated whiteboard explanations and inspect drawing steps; generating new lessons requires user-provided API keys. _Free · AI-native · Web_
 - [Wolfram Alpha](https://www.wolframalpha.com/) - Computational knowledge engine with step-by-step math/science solutions. _Freemium · AI-native · Web · iOS · Android_
 
 ### Language Learning
