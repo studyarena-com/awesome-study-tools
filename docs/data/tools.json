@@ -3656,6 +3656,26 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "whiteboard-ai-tutor",
+      "name": "Whiteboard AI Tutor",
+      "url": "https://molly554.github.io/whiteboard-ai-tutor/",
+      "description": "Replay model-generated whiteboard explanations and inspect drawing steps; generating new lessons requires user-provided API keys.",
+      "categories": [
+        "ai-tutors-homework-help",
+        "math-stem"
+      ],
+      "regions": [],
+      "countries": [],
+      "ai_role": "native",
+      "access": "free",
+      "platforms": [
+        "Web"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-05"
+    },
+    {
       "id": "wolfram-alpha",
       "name": "Wolfram Alpha",
       "url": "https://www.wolframalpha.com/",
