@@ -8,7 +8,7 @@
 [![Catalog validation](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml)
 [![Link check](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml)
 [![CC0 1.0](https://img.shields.io/badge/license-CC0--1.0-4a5568.svg)](LICENSE)
-![176 tools](https://img.shields.io/badge/tools-176-315c4c.svg)
+![177 tools](https://img.shields.io/badge/tools-177-315c4c.svg)
 
 A global, community-curated directory of study and learning tools. **The complete resource is the clickable Markdown list on this repository page**—no app or separate site required. Browse by category or region below, or use <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>F</kbd> to find a tool.
 
@@ -68,6 +68,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 
 - [Bear](https://bear.app/) - Elegant markdown writing app with tags and cross-note links. _Freemium · No AI · iOS · macOS_
 - [GoodNotes 6](https://www.goodnotes.com/) - Premium handwriting notes with OCR, PDF annotation, and AI study tools. _Paid · AI features · iOS · macOS · Android_
+- [Knovum](https://madebyzan.github.io/knovum/) - Open-source desktop knowledge base that keeps notes, lecture recordings and PDFs on the machine, transcribes and OCRs them locally, and cites the source behind each answer. _Free · AI-native · macOS · Windows_
 - [Logseq](https://logseq.com/) - Open-source outliner for networked thought on local files. _Free · AI features · Desktop · iOS · Android_
 - [Microsoft OneNote](https://onenote.cloud.microsoft/) - Free, feature-rich digital notebook with Copilot in Microsoft 365. _Free · AI features · Web · Desktop · iOS · Android_
 - [Notability](https://notability.com/) - Handwriting + audio recording + typed notes, with AI summaries. _Freemium · AI features · iOS · macOS_
@@ -264,6 +265,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 - [Course Hero](https://www.coursehero.com/) - Crowdsourced college document library and Q&A with an AI tutoring layer. _Freemium · AI features · Web_
 - [Fireflies.ai](https://fireflies.ai/) - AI transcription, search, and summaries for recorded sessions. _Freemium · AI-native · Web · iOS · Android_
 - [Gemini Notebook](https://notebook.google.com/) - Source-grounded notes, summaries, questions, and audio over uploaded learning materials. _Free · AI-native · Web_
+- [Knovum](https://madebyzan.github.io/knovum/) - Open-source desktop knowledge base that keeps notes, lecture recordings and PDFs on the machine, transcribes and OCRs them locally, and cites the source behind each answer. _Free · AI-native · macOS · Windows_
 - [Knowt](https://knowt.com/) - Converts notes and uploads into flashcards, quizzes, and study guides automatically. _Freemium · AI-native · Web · iOS · Android_
 - [Otter.ai](https://otter.ai/) - Real-time lecture/meeting transcription with AI summaries. _Freemium · AI-native · Web · iOS · Android_
 - [Passei Direto](https://www.passeidireto.com/) - Portuguese-language university study documents and AI-assisted study features. _Freemium · AI-native · Web_

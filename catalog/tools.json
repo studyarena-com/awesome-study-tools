@@ -1661,6 +1661,27 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "knovum",
+      "name": "Knovum",
+      "url": "https://madebyzan.github.io/knovum/",
+      "description": "Open-source desktop knowledge base that keeps notes, lecture recordings and PDFs on the machine, transcribes and OCRs them locally, and cites the source behind each answer.",
+      "categories": [
+        "note-taking-knowledge-management",
+        "lecture-document-ai"
+      ],
+      "regions": [],
+      "countries": [],
+      "ai_role": "native",
+      "access": "free",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-08"
+    },
+    {
       "id": "knowt",
       "name": "Knowt",
       "url": "https://knowt.com/",
