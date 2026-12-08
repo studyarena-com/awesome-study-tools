@@ -900,6 +900,26 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "cram-ai",
+      "name": "Cram AI",
+      "url": "https://cramai.study/",
+      "description": "Builds a prioritized exam study plan from your own notes and slides, with time estimates, practice questions, and cited recommendations on which topics to skip.",
+      "categories": [
+        "focus-productivity-study-planning",
+        "test-prep"
+      ],
+      "regions": [],
+      "countries": [],
+      "ai_role": "native",
+      "access": "freemium",
+      "platforms": [
+        "Web"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-08"
+    },
+    {
       "id": "crashcourse",
       "name": "CrashCourse",
       "url": "https://www.youtube.com/@crashcourse",
