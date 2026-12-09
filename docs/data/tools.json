@@ -2318,6 +2318,26 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "orkas",
+      "name": "Orkas",
+      "url": "https://orkas.ai/",
+      "description": "Desktop AI workspace for organizing research by project and drafting briefs with source notes and limitations to review.",
+      "categories": [
+        "research-reading-writing"
+      ],
+      "regions": [],
+      "countries": [],
+      "ai_role": "native",
+      "access": "freemium",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-09"
+    },
+    {
       "id": "otter-ai",
       "name": "Otter.ai",
       "url": "https://otter.ai/",
