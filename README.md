@@ -123,6 +123,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 - [ELSA Speak](https://elsaspeak.com/en) - AI-supported English pronunciation practice using speech recognition. _Freemium · AI-native · iOS · Android_
 - [HelloTalk](https://www.hellotalk.com/) - Language exchange with native speakers, with AI grammar correction. _Freemium · AI features · iOS · Android_
 - [italki](https://www.italki.com/) - 1-on-1 lessons with professional teachers and community tutors in any language. _Pay as you go · AI features · Web · iOS · Android_
+- [JLPT Read](https://jlptread.com/app) - Japanese graded reading stories (JLPT N5–N1) with furigana, audio, tap-to-lookup dictionary, kanji stroke order, and 6-language translations. _Freemium · AI features · Web · iOS · Android_
 - [LingQ](https://www.lingq.com/en/) - Language practice through reading and listening to authentic content. _Freemium · AI features · Web · iOS · Android_
 - [mikan](https://mikan.link/) - English vocabulary practice for Japanese learners preparing for school and proficiency exams. _Freemium · AI features · Web_
 - [Pimsleur](https://www.pimsleur.com/) - Audio-first spaced-repetition method, great for commutes. _Paid · No AI · Web · iOS · Android_
