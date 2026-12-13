@@ -3866,6 +3866,33 @@
       "status": "active",
       "maintainer_affiliated": false,
       "last_reviewed": "2026-08-18"
+    },
+    {
+      "id": "winklingo",
+      "name": "WinkLingo",
+      "url": "https://winklingo.com/en/shadowing",
+      "description": "Free 4-accent English shadowing studio (US/UK/AU/CA) and semantic phrase search across 770K+ YouTube videos and 1.8M+ film clips, plus a free bilingual YouTube caption extension.",
+      "categories": [
+        "course-platforms-video-learning"
+      ],
+      "regions": [
+        "middle-east-north-africa"
+      ],
+      "countries": [
+        "Egypt",
+        "UAE"
+      ],
+      "ai_role": "none",
+      "access": "pay-as-you-go",
+      "platforms": [
+        "web",
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-08-18"
     }
   ]
 }

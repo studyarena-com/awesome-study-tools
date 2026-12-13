@@ -8,7 +8,7 @@
 [![Catalog validation](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml)
 [![Link check](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml)
 [![CC0 1.0](https://img.shields.io/badge/license-CC0--1.0-4a5568.svg)](LICENSE)
-![176 tools](https://img.shields.io/badge/tools-176-315c4c.svg)
+![177 tools](https://img.shields.io/badge/tools-177-315c4c.svg)
 
 A global, community-curated directory of study and learning tools. **The complete resource is the clickable Markdown list on this repository page**—no app or separate site required. Browse by category or region below, or use <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>F</kbd> to find a tool.
 
@@ -202,6 +202,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 - [Squla](https://www.squla.nl/) - Gamified Dutch primary school practice (Groep 1–8). _Paid · No AI · Web_
 - [Top Hat](https://tophat.com/) - Higher-ed classroom engagement and interactive textbooks (Toronto). _Institutional · AI features · Web_
 - [Udemy](https://www.udemy.com/) - Large instructor-created course marketplace, often deeply discounted. _Pay as you go · AI features · Web · iOS · Android_
+- [WinkLingo](https://winklingo.com/en/shadowing) - Free 4-accent English shadowing studio (US/UK/AU/CA) and semantic phrase search across 770K+ YouTube videos and 1.8M+ film clips, plus a free bilingual YouTube caption extension. _Pay as you go · No AI · web · chrome · edge · firefox_
 
 ### Test Prep (Global)
 
@@ -390,6 +391,7 @@ _A selective regional view, not a claim of complete coverage._
 - [Alef Education](https://www.alefeducation.com/) - Arabic-first adaptive K–12 learning platform for schools and individual learners. _Course Platforms & Video Learning · Institutional_
 - [Almentor](https://www.almentor.net/home) - Arabic-language courses in professional and personal development. _Course Platforms & Video Learning · Pay as you go_
 - [Noon Academy](https://www.noonacademy.com/) - Social learning, live classes, and exam preparation for Arabic-speaking learners. _Test Prep (Global) · Freemium_
+- [WinkLingo](https://winklingo.com/en/shadowing) - Free 4-accent English shadowing studio (US/UK/AU/CA) and semantic phrase search across 770K+ YouTube videos and 1.8M+ film clips, plus a free bilingual YouTube caption extension. _Course Platforms & Video Learning · Pay as you go_
 
 ### Latin America
 
