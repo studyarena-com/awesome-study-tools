@@ -2217,6 +2217,27 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "novip",
+      "name": "NOVIP",
+      "url": "https://novip.site/",
+      "description": "Free no-login browser toolbox for Chinese university students, with 102 tools for grade calculation, PDF and image tasks, and study planning (Chinese UI).",
+      "categories": [
+        "focus-productivity-study-planning"
+      ],
+      "regions": [
+        "china"
+      ],
+      "countries": [],
+      "ai_role": "none",
+      "access": "free",
+      "platforms": [
+        "Web"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-18"
+    },
+    {
       "id": "oboe",
       "name": "Oboe",
       "url": "https://oboe.com/",
