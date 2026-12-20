@@ -266,6 +266,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 - [Gemini Notebook](https://notebook.google.com/) - Source-grounded notes, summaries, questions, and audio over uploaded learning materials. _Free · AI-native · Web_
 - [Knowt](https://knowt.com/) - Converts notes and uploads into flashcards, quizzes, and study guides automatically. _Freemium · AI-native · Web · iOS · Android_
 - [Otter.ai](https://otter.ai/) - Real-time lecture/meeting transcription with AI summaries. _Freemium · AI-native · Web · iOS · Android_
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. _Freemium · AI-native · macOS_
 - [Passei Direto](https://www.passeidireto.com/) - Portuguese-language university study documents and AI-assisted study features. _Freemium · AI-native · Web_
 - [Quizlet](https://quizlet.com/) - Widely used flashcard platform with Learn/Match/Test modes and Q-Chat AI tutor. _Freemium · AI features · Web · iOS · Android_
 - [Studocu](https://www.studocu.com/) - Peer-shared study documents with course-specific search and AI-assisted features. _Freemium · AI features · Web · iOS · Android_
