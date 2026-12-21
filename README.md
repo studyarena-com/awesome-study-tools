@@ -8,7 +8,7 @@
 [![Catalog validation](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml)
 [![Link check](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml)
 [![CC0 1.0](https://img.shields.io/badge/license-CC0--1.0-4a5568.svg)](LICENSE)
-![176 tools](https://img.shields.io/badge/tools-176-315c4c.svg)
+![177 tools](https://img.shields.io/badge/tools-177-315c4c.svg)
 
 A global, community-curated directory of study and learning tools. **The complete resource is the clickable Markdown list on this repository page**—no app or separate site required. Browse by category or region below, or use <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>F</kbd> to find a tool.
 
@@ -84,6 +84,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 - [FoondaMate](https://foondamate.com/) - Low-data study assistance delivered through WhatsApp and Messenger. _Freemium · AI-native · Web_
 - [Gemini](https://gemini.google.com/) - Google's multimodal AI assistant, integrated with Workspace and Search. _Freemium · AI-native · Web · iOS · Android_
 - [Khanmigo](https://www.khanmigo.ai/) - Khan Academy's Socratic AI tutor that guides rather than answers; multilingual, image input. _Free · AI-native · Web · iOS_
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - Plan source-grounded study sessions and quizzes through a permission-gated tutor skill and self-hosted app; own-material generation requires model API keys. _Free · AI-native · Web_
 - [M-Shule](https://m-shule.com/) - Adaptive SMS/WhatsApp tutoring for Kenyan primary (CBC curriculum) in low-data environments. _Paid · AI-native · Web_
 - [Photomath](https://photomath.com/) - Camera-based step-by-step math solver. _Freemium · AI-native · iOS · Android_
 - [QANDA (Mathpresso)](https://qanda.ai/en) - Photo-based mathematics explanations and tutoring support. _Freemium · AI-native · Web_

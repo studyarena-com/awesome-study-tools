@@ -1832,6 +1832,25 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "lynote-ai-study-agent",
+      "name": "Lynote AI Study Agent",
+      "url": "https://github.com/lynote-ai/ai-study-agent",
+      "description": "Plan source-grounded study sessions and quizzes through a permission-gated tutor skill and self-hosted app; own-material generation requires model API keys.",
+      "categories": [
+        "ai-tutors-homework-help"
+      ],
+      "regions": [],
+      "countries": [],
+      "ai_role": "native",
+      "access": "free",
+      "platforms": [
+        "Web"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-21"
+    },
+    {
       "id": "m-shule",
       "name": "M-Shule",
       "url": "https://m-shule.com/",
