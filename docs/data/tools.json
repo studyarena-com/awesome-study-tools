@@ -2066,6 +2066,27 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "moment-timer",
+      "name": "Moment Timer",
+      "url": "https://xort486-max.github.io/moment-timer/",
+      "description": "Free, no-signup browser study timer with Pomodoro modes, ambient sounds, offline support, and a shareable study-session card.",
+      "categories": [
+        "focus-productivity-study-planning"
+      ],
+      "regions": [
+        "south-korea"
+      ],
+      "countries": [],
+      "ai_role": "none",
+      "access": "free",
+      "platforms": [
+        "Web"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-23"
+    },
+    {
       "id": "monoxer",
       "name": "Monoxer",
       "url": "https://corp.monoxer.com/",

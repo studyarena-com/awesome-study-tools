@@ -8,7 +8,7 @@
 [![Catalog validation](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml)
 [![Link check](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml)
 [![CC0 1.0](https://img.shields.io/badge/license-CC0--1.0-4a5568.svg)](LICENSE)
-![176 tools](https://img.shields.io/badge/tools-176-315c4c.svg)
+![177 tools](https://img.shields.io/badge/tools-177-315c4c.svg)
 
 A global, community-curated directory of study and learning tools. **The complete resource is the clickable Markdown list on this repository page**—no app or separate site required. Browse by category or region below, or use <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>F</kbd> to find a tool.
 
@@ -136,6 +136,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 - [Focusmate](https://www.focusmate.com/) - Virtual co-working: get paired with an accountability partner for timed sessions. _Freemium · No AI · Web_
 - [Forest](https://www.forestapp.cc/) - Gamified Pomodoro; grow a virtual tree while you focus (funds real trees). _Freemium · No AI · iOS · Android · Browser extension_
 - [Freedom](https://freedom.to/) - Cross-device website and app blocker with scheduled sessions. _Paid · No AI · Multiple platforms_
+- [Moment Timer](https://xort486-max.github.io/moment-timer/) - Free, no-signup browser study timer with Pomodoro modes, ambient sounds, offline support, and a shareable study-session card. _Free · No AI · Web_
 - [MyStudyLife](https://mystudylife.com/) - Student planner for classes, assignments, exams, and timetables. _Free · No AI · Web · iOS · Android_
 - [Reclaim.ai](https://reclaim.ai/) - AI scheduling that auto-blocks focus/study time around your calendar. _Freemium · AI-native · Web_
 - [StudyArena](https://studyarena.com/) 🏠 - Multi-model study workspace for comparing AI answers and creating materials from uploaded coursework. _Free · AI-native · Web_
@@ -368,6 +369,7 @@ _A selective regional view, not a claim of complete coverage._
 
 - [EBSi](https://www.ebsi.co.kr/) - Government-supported online preparation for South Korea's CSAT examination. _Test Prep (Global) · Free_
 - [Megastudy](https://www.megastudy.net/) - Online lectures and preparation for South Korea's CSAT examination. _Test Prep (Global) · Paid_
+- [Moment Timer](https://xort486-max.github.io/moment-timer/) - Free, no-signup browser study timer with Pomodoro modes, ambient sounds, offline support, and a shareable study-session card. _Focus, Productivity & Study Planning · Free_
 - [QANDA (Mathpresso)](https://qanda.ai/en) - Photo-based mathematics explanations and tutoring support. _AI Tutors & Homework Help · Freemium_
 - [Santa (Socra AI)](https://corp.socra.ai/en) - Adaptive preparation and score practice for English proficiency exams. _Test Prep (Global) · Freemium_
 - [YPT (Yeolpumta)](https://www.yeolpumta.com/en/) - Study timer, app blocking, group challenges, and accountability leaderboards. _Focus, Productivity & Study Planning · Freemium_
