@@ -8,7 +8,7 @@
 [![Catalog validation](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml)
 [![Link check](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml)
 [![CC0 1.0](https://img.shields.io/badge/license-CC0--1.0-4a5568.svg)](LICENSE)
-![176 tools](https://img.shields.io/badge/tools-176-315c4c.svg)
+![177 tools](https://img.shields.io/badge/tools-177-315c4c.svg)
 
 A global, community-curated directory of study and learning tools. **The complete resource is the clickable Markdown list on this repository page**—no app or separate site required. Browse by category or region below, or use <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>F</kbd> to find a tool.
 
@@ -110,6 +110,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 - [PhET Interactive Simulations](https://phet.colorado.edu/) - Free interactive simulations for physics, chemistry, mathematics, and earth science. _Free · No AI · Web · iOS · Android_
 - [Qubena](https://qubena.com/) - COMPASS's AI-adaptive tablet math/Japanese for elementary and junior high schools. _Institutional · AI-native · Web_
 - [Siyavula](https://www.siyavula.com/) - Open textbooks and adaptive mathematics and science practice. _Institutional · AI-native · Web_
+- [SkillXM (LianXueBao)](https://skillxm.cn/) - Chinese primary-school practice worksheets and teaching tools for maths, pinyin and English dictation, with printable exports. _Freemium · No AI · Web_
 - [Symbolab](https://www.symbolab.com/) - Step-by-step solver for algebra through calculus with detailed explanations. _Freemium · AI features · Web · iOS · Android_
 - [Wolfram Alpha](https://www.wolframalpha.com/) - Computational knowledge engine with step-by-step math/science solutions. _Freemium · AI-native · Web · iOS · Android_
 
@@ -127,6 +128,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 - [mikan](https://mikan.link/) - English vocabulary practice for Japanese learners preparing for school and proficiency exams. _Freemium · AI features · Web_
 - [Pimsleur](https://www.pimsleur.com/) - Audio-first spaced-repetition method, great for commutes. _Paid · No AI · Web · iOS · Android_
 - [Shanbay](https://web.shanbay.com/web/main) - Sentence-level English reading and listening practice. _Freemium · AI features · Web_
+- [SkillXM (LianXueBao)](https://skillxm.cn/) - Chinese primary-school practice worksheets and teaching tools for maths, pinyin and English dictation, with printable exports. _Freemium · No AI · Web_
 - [Slang](https://slangapp.com/) - AI-powered professional/workplace English for LatAm professionals. _Paid · AI-native · Web_
 - [Youdao Dictionary](https://www.youdao.com/) - Chinese dictionary, translation, language practice, and AI-assisted study tools. _Freemium · AI-native · Web_
 
@@ -344,6 +346,7 @@ _A selective regional view, not a claim of complete coverage._
 
 - [Baicizhan](https://www.baicizhan.com/) - Gamified English vocabulary practice for Chinese-speaking learners. _Language Learning · Freemium_
 - [Shanbay](https://web.shanbay.com/web/main) - Sentence-level English reading and listening practice. _Language Learning · Freemium_
+- [SkillXM (LianXueBao)](https://skillxm.cn/) - Chinese primary-school practice worksheets and teaching tools for maths, pinyin and English dictation, with printable exports. _Math & STEM, Language Learning · Freemium_
 - [Squirrel AI](https://squirrelai.com/) - Adaptive learning and practice delivered online and through learning centres. _AI Tutors & Homework Help · Pay as you go_
 - [Xueersi](https://www.xueersi.com/) - Adaptive learning devices, digital practice, and enrichment classes for learners in China. _AI Tutors & Homework Help · Paid_
 - [Youdao Dictionary](https://www.youdao.com/) - Chinese dictionary, translation, language practice, and AI-assisted study tools. _Language Learning · Freemium_
