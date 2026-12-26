@@ -2989,6 +2989,30 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "skillxm",
+      "name": "SkillXM (LianXueBao)",
+      "url": "https://skillxm.cn/",
+      "description": "Chinese primary-school practice worksheets and teaching tools for maths, pinyin and English dictation, with printable exports.",
+      "categories": [
+        "math-stem",
+        "language-learning"
+      ],
+      "regions": [
+        "china"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "ai_role": "none",
+      "access": "freemium",
+      "platforms": [
+        "Web"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-26"
+    },
+    {
       "id": "slang",
       "name": "Slang",
       "url": "https://slangapp.com/",
