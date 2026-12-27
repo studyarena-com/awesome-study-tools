@@ -2610,6 +2610,25 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "purposegate",
+      "name": "PurposeGate",
+      "url": "https://purposegate.com/",
+      "description": "App blocker with scheduled study hours, a pause before chosen apps open, and a focus timer.",
+      "categories": [
+        "focus-productivity-study-planning"
+      ],
+      "regions": [],
+      "countries": [],
+      "ai_role": "features",
+      "access": "freemium",
+      "platforms": [
+        "iOS"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-27"
+    },
+    {
       "id": "qanda",
       "name": "QANDA (Mathpresso)",
       "url": "https://qanda.ai/en",
