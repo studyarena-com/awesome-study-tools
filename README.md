@@ -8,7 +8,7 @@
 [![Catalog validation](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/validate.yml)
 [![Link check](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml/badge.svg)](https://github.com/studyarena-com/awesome-study-tools/actions/workflows/links.yml)
 [![CC0 1.0](https://img.shields.io/badge/license-CC0--1.0-4a5568.svg)](LICENSE)
-![176 tools](https://img.shields.io/badge/tools-176-315c4c.svg)
+![177 tools](https://img.shields.io/badge/tools-177-315c4c.svg)
 
 A global, community-curated directory of study and learning tools. **The complete resource is the clickable Markdown list on this repository page**—no app or separate site required. Browse by category or region below, or use <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>F</kbd> to find a tool.
 
@@ -142,6 +142,7 @@ Every tool name below is a direct link. Entries are alphabetical within each sec
 - [StudyBits](https://studybits.app/) - Reinforcement-learning adaptive study platform that kills decision fatigue. _Freemium · AI-native · Web_
 - [Studyplus](https://www.studyplus.jp/) - Study tracking and social accountability for learners in Japan. _Free · No AI · Web_
 - [Todoist](https://www.todoist.com/) - Clean, powerful task manager with natural-language input. _Freemium · AI features · Multiple platforms_
+- [Tomato Timer: Pomodoro Focus](https://z-ax.com/pomodoro/) - Pomodoro study timer with adjustable work and break lengths, brown noise and other ambient sounds, a task list, a home-screen widget, and stats for the last 7 days; works offline. _Freemium · No AI · Android_
 - [YPT (Yeolpumta)](https://www.yeolpumta.com/en/) - Study timer, app blocking, group challenges, and accountability leaderboards. _Freemium · No AI · iOS · Android_
 
 ### Research, Reading & Writing

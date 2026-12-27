@@ -3443,6 +3443,25 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "tomato-timer-pomodoro-focus",
+      "name": "Tomato Timer: Pomodoro Focus",
+      "url": "https://z-ax.com/pomodoro/",
+      "description": "Pomodoro study timer with adjustable work and break lengths, brown noise and other ambient sounds, a task list, a home-screen widget, and stats for the last 7 days; works offline.",
+      "categories": [
+        "focus-productivity-study-planning"
+      ],
+      "regions": [],
+      "countries": [],
+      "ai_role": "none",
+      "access": "freemium",
+      "platforms": [
+        "Android"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-27"
+    },
+    {
       "id": "top-hat",
       "name": "Top Hat",
       "url": "https://tophat.com/",
