@@ -837,6 +837,25 @@
       "last_reviewed": "2026-08-18"
     },
     {
+      "id": "cotton",
+      "name": "Cotton",
+      "url": "https://www.heycotton.app/for/self-directed-learning",
+      "description": "An AI study assistant that builds a learning path from free material, creates cards and practice tests linked to their sources, and plans for exams.",
+      "categories": [
+        "focus-productivity-study-planning"
+      ],
+      "regions": [],
+      "countries": [],
+      "ai_role": "native",
+      "access": "freemium",
+      "platforms": [
+        "Chrome"
+      ],
+      "status": "active",
+      "maintainer_affiliated": false,
+      "last_reviewed": "2026-12-28"
+    },
+    {
       "id": "course-hero",
       "name": "Course Hero",
       "url": "https://www.coursehero.com/",
